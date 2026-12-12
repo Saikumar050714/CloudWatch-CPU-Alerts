@@ -1,0 +1,17 @@
+
+#!/bin/bash
+
+sudo su
+
+# Update the system
+dnf update -y
+
+# Upgrade installed packages
+dnf upgrade -y
+
+# Install stress package
+dnf install -y stress-ng
+
+# top
+# stress-ng --cpu $(nproc) --timeout 180s &
+# top
